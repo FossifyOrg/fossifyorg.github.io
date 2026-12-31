@@ -200,7 +200,7 @@ export const apps: FossifyApp[] = [
     repo: "Documents",
     title: "Fossify Documents",
     shortTitle: "Documents",
-    status: "Beta",
+    status: "Stable",
     category: "Utilities",
     packageName: "org.fossify.documents",
     isFree: false,
